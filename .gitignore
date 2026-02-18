@@ -1,0 +1,40 @@
+# ------------------------------
+# Virtual Environments
+# ------------------------------
+.venv/
+venv/
+env/
+
+# ------------------------------
+# Python Cache & Compiled Files
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ------------------------------
+# FAISS & Model Artifacts
+# ------------------------------
+*.index
+*.safetensors
+.cache/
+huggingface/
+hf_cache/
+
+# ------------------------------
+# Jupyter Notebook Checkpoints
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# OS / System Files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Logs & Temp Files
+# ------------------------------
+*.log
+*.tmp
